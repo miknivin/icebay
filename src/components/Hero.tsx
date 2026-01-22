@@ -85,7 +85,7 @@ export default function Hero() {
             animate={{ opacity: 1, scale: isDesktop ? 1 : 1.5, x: 0 }}
             transition={{ duration: 1, ease: "easeOut" }}
             className="relative w-full aspect-video"
-            style={{ maxWidth: isDesktop ? '480px' : 'none' }}
+            style={{ maxWidth: isDesktop ? '700px' : 'none' }}
           >
             {/* No box styling */}
             <div className="w-full h-full rounded-2xl overflow-hidden">
